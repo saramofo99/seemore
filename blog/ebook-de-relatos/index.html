@@ -1023,11 +1023,11 @@ html[data-home="1"] .trust{display:block}
   renderCart();
   /* zonas de la habitación */
   var HS=[
-    {h:'#cine',t:'Televisión: camisetas de directoras',sh:['rect',45,232,128,122],lab:['camisetas','de directoras'],x:18,y:368,to:[100,356]},
-    {h:'#libros',t:'Librería: escritoras',sh:['rect',197,272,181,216],lab:['escritoras'],x:232,y:496,to:[287,489]},
-    {h:'#disenos',t:'Corcho: diseños con sensibilidad',sh:['rect',245,113,348,203],lab:['diseños con','sensibilidad'],x:405,y:322,to:[450,317]},
-    {h:'#sobre-mi',t:'Cama: sobre mí',sh:['poly','452,528 470,396 700,358 806,372 806,472 520,536'],lab:['sobre mí'],x:560,y:452,to:null},
-    {h:'#contacto',t:'Teléfono: contacto',sh:['rect',886,386,82,48],lab:['contacto'],x:846,y:342,to:[926,385]}];
+    {h:'../../camisetas-directoras/',t:'Televisión: camisetas de directoras',sh:['rect',45,232,128,122],lab:['camisetas','de directoras'],x:18,y:368,to:[100,356]},
+    {h:'../../camisetas-escritoras/',t:'Librería: escritoras',sh:['rect',197,272,181,216],lab:['escritoras'],x:232,y:496,to:[287,489]},
+    {h:'../../camisetas-con-frases/',t:'Corcho: diseños con sensibilidad',sh:['rect',245,113,348,203],lab:['diseños con','sensibilidad'],x:405,y:322,to:[450,317]},
+    {h:'../../sobre-mi/',t:'Cama: sobre mí',sh:['poly','452,528 470,396 700,358 806,372 806,472 520,536'],lab:['sobre mí'],x:560,y:452,to:null},
+    {h:'../../contacto/',t:'Teléfono: contacto',sh:['rect',886,386,82,48],lab:['contacto'],x:846,y:342,to:[926,385]}];
   var ov=$('#ov');
   if(ov)HS.forEach(function(o){
     var a=el('a',{'class':'hs',href:o.h,'aria-label':o.t},ov);
