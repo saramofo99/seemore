@@ -506,6 +506,14 @@ html[data-home="1"] .trust{display:block}
 .art .by{font-size:15px}
 .art .tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0 4px}
 .art .tags span{background:var(--green);color:#3d5a37;border-radius:99px;padding:3px 12px;font-size:14px;font-weight:400}
+/* tienda minimalista */
+.zones{gap:16px;margin-top:28px}
+.zone,.zone.c,.zone.l,.zone.d{background:#fff;border:1px solid rgba(31,29,27,.12);border-radius:14px;box-shadow:none;min-height:0;padding:26px 26px 24px;display:flex;flex-direction:column;gap:4px;transition:border-color .2s}
+.zone svg{display:none}
+.zone h2{font-family:var(--hand);font-weight:400;font-size:32px;margin:0;line-height:1.1}
+.zone p{font-family:var(--body);font-size:19px;opacity:.7;max-width:none}
+.zone::after{content:"Ver →";font-family:var(--body);margin-top:16px;font-size:18px;color:var(--rose-d)}
+.zone:hover{transform:none;border-color:var(--rose-d)}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -630,7 +638,7 @@ html[data-home="1"] .trust{display:block}
       <a class="zone d" href="../../camisetas-con-frases/"><h2>Diseños</h2><p>Diseños con sensibilidad</p>
         <svg viewBox="0 0 150 150" aria-hidden="true"><g transform="rotate(-8 75 75)"><rect x="30" y="26" width="86" height="100" fill="#fff" stroke="#1F1D1B" stroke-width="3.5"/><rect x="38" y="34" width="70" height="66" fill="#F2C2CD"/></g><circle cx="76" cy="26" r="9" fill="#CE6080" stroke="#1F1D1B" stroke-width="3"/></svg></a>
     </div>
-    <section class="faq">
+    <section class="faq" id="preguntas-frecuentes">
       <h2>Preguntas frecuentes</h2>
       <h3>¿Qué frase puedo poner en una camiseta?</h3>
       <p>La que te represente: corta, que se lea de un vistazo y que te diga algo a ti. Las de Seemore salen del cine y de los libros.</p>
@@ -887,7 +895,7 @@ html[data-home="1"] .trust{display:block}
 <section class="trust gut"><div class="in tr1"><span class="ti"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16L24 8L40 16V34L24 42L8 34Z M8 16L24 24L40 16M24 24V42" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg><b>Envío gratuito</b></span><span class="ti"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14H30V32H6ZM30 20H38L43 26V32H30M14 36a3 3 0 1 0 .1 0M36 36a3 3 0 1 0 .1 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>Entrega en 3–5 días</span><span class="ti"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 22A14 14 0 0 1 36 15M38 26A14 14 0 0 1 12 33M36 8V16H28M12 40V32H20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Devoluciones hasta 30 días</span></div></section>
 <footer class="gut">
   <div class="in">
-    <div><h4>Servicio al cliente</h4><ul><li><a href="../../legal/">Pedidos y envíos</a></li><li><a href="../../legal/">Devoluciones</a></li><li><a href="../../tallas/">Guía de tallas</a></li><li><a href="../../legal/">Preguntas frecuentes</a></li><li><a href="../../legal/">Política de cookies</a></li><li><a href="../../legal/">Aviso legal</a></li><li><a href="../../legal/">Política de privacidad</a></li><li><a href="../../legal/">Términos del servicio</a></li><li><a href="../../legal/">Política de reembolso</a></li></ul></div>
+    <div><h4>Servicio al cliente</h4><ul><li><a href="../../legal/">Pedidos y envíos</a></li><li><a href="../../legal/">Devoluciones</a></li><li><a href="../../tallas/">Guía de tallas</a></li><li><a href="../../tienda/#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="../../legal/">Política de cookies</a></li><li><a href="../../legal/">Aviso legal</a></li><li><a href="../../legal/">Política de privacidad</a></li><li><a href="../../legal/">Términos del servicio</a></li><li><a href="../../legal/">Política de reembolso</a></li></ul></div>
     <div><h4>Nuestra tienda</h4><ul><li><a href="../../sobre-mi/">Sobre mí</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../contacto/">Contacto</a></li></ul></div>
     <div class="club"><h4>Entra en el club</h4>
       <p>Suscríbete y consigue tu ebook con minirelatos exclusivos.</p>
