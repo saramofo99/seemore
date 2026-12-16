@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cuenta/
+Disallow: /gracias/
+
+Sitemap: https://seemorecamisetas.es/sitemap.xml
